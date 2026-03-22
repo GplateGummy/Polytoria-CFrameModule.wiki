@@ -24,7 +24,7 @@ Multiplication is the most powerful operator. It handles two cases depending on 
 
 ### CFrame * CFrame
 
-Combines two CFrames. The right-hand CFrame is applied **relative to** the left-hand one — its position and rotation are interpreted in the left CFrame's local space. This is the standard way to compose transforms.
+Combines two CFrames. The right-hand CFrame is applied relative to the left-hand one; its position and rotation are interpreted in the left CFrame's local space. This is the standard way to compose transforms.
 
 ```lua
 local pos = CFrame.New(5, 0, 5)
