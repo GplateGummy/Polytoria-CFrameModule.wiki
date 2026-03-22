@@ -6,7 +6,7 @@ These methods convert points and directions between **world space** and a CFrame
 
 ## World Space vs. Local Space
 
-**World space** is the shared coordinate system of the game — every object's absolute position and rotation.
+**World space** is the shared coordinate system of the game; it defines every object's absolute position and rotation.
 
 **Local space** is relative to a specific CFrame. The origin of local space is the CFrame's own position, and the axes align with its rotation. A point at `(0, 0, -5)` in local space means "5 studs in front of this CFrame", regardless of which direction it is actually facing in the world.
 
@@ -55,7 +55,7 @@ local localPos = myCF:PointToObjectSpace(someWorldPosition)
 
 ## `CFrame:VectorToWorldSpace(vector)`
 
-Rotates a direction `vector` from this CFrame's local space into world space. Unlike `PointToWorldSpace`, this does **not** apply the CFrame's position — only rotation is applied. Use this for directions, normals, and velocities.
+Rotates a direction `vector` from this CFrame's local space into world space. Unlike `PointToWorldSpace`, this does **not** apply the CFrame's position; only rotation is applied. Use this for directions, normals, and velocities.
 
 ```lua
 -- Get the actual world-space forward direction of this CFrame
