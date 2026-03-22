@@ -59,7 +59,7 @@ local cf = CFrame.lookAlong(Vector3.New(0, 5, 0), Vector3.New(0, 1, 0))
 
 ## `CFrame.Angles(rx, ry, rz)`
 
-Creates a rotation-only CFrame from Euler angles in **radians**, applied in Y -> X -> Z order. This is the shortest way to create a rotation for everyday use.
+Creates a rotation-only CFrame from Euler angles in **radians**, applied in X -> Y -> Z order. This is the shortest way to create a rotation for everyday use.
 
 ```lua
 local rot = CFrame.Angles(math.rad(45), 0, 0)
