@@ -1,4 +1,4 @@
-[[Home]] | [[Constants and Properties]] | [[CFrame Math and Operators]] | [[Creation Functions]] | [[Space Transformation]] | [[Object Handling]]
+[[Home]] | [[Constants and Properties]] | [[CFrame Math and Operators]] | **Conversion and Decomposition** | [[Creation Functions]] | [[Space Transformation]] | [[Object Handling]]
 
 ---
 
