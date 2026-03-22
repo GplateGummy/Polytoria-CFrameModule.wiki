@@ -2,7 +2,7 @@
 
 ---
 
-## `CFrame.New(...)` / `CFrame.new(...)`
+### `CFrame.New(...)` / `CFrame.new(...)`
 
 Creates a new CFrame. Accepts several argument combinations:
 
