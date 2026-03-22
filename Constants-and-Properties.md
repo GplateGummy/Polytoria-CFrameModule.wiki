@@ -10,7 +10,7 @@ These values are available directly on the `CFrame` table.
 |---|---|
 | `CFrame.identity` | A ready-made identity CFrame at the origin with no rotation. |
 | `CFrame.Identity` | Alias for `CFrame.identity`. |
-| `CFrame.Version` | The version string of the module, e.g. `"V1.2"`. |
+| `CFrame.Version` | The version string of the module, e.g. `"V1.22"`. |
 
 ```lua
 local cf = CFrame.identity
