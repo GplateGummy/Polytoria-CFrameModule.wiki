@@ -1,6 +1,6 @@
 # CFrameModule
 
-**Version:** V1.2 | **Author:** GplateGam
+**Version:** V1.22 | **Author:** GplateGam
 
 A full CFrame implementation for [Polytoria](https://polytoria.com), matching the Roblox CFrame API as closely as possible. Supports creation, math, rotation conversion, object manipulation, and more.
 
